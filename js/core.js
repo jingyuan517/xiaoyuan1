@@ -523,7 +523,7 @@ window.deleteAnniversaryItem = function(id) {
     }
 };
 
-const _BACKUP_PREFIX = 'BACKUP_V1_';
+const _BACKUP_PREFIX = APP_PREFIX + 'BACKUP_';
 function _backupCriticalData() {
     if (window._skipBackup) return;
     try {
